@@ -38,7 +38,7 @@
 
 Summary:            Provides command line interface to CMT, MBM, CAT, CDP and MBA technologies
 Name:               %{githubname}
-Release:            2%{?dist}
+Release:            3%{?dist}
 Version:            %{githubver}
 License:            BSD
 Group:              Development/Tools
@@ -172,6 +172,10 @@ install -m 0644 %{_builddir}/%{githubfull}/examples/c/CMT_MBM/monitor_app.c %{bu
 %doc %{_usrsrc}/%{githubfull}/LICENSE
 
 %changelog
+* Thu Jun 11 2020 Martin Cermak <mcermak@redhat.com> - 2.0.0-3
+- NVR bump and rebuild because of CI gating.
+  Related: #1682388
+
 * Mon Oct 08 2018 Jiri Olsa <jolsa@redhat.com>  - 2.0.0-2
 - New release 2.0.0-2
 - passing distro CFLAGS/LDFLAGS
